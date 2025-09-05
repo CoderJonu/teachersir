@@ -1,0 +1,53 @@
+/* General page styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Card container */
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    max-width: 800px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Heading */
+h1 {
+    color: #2a5298;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-style: italic;
+    color: #555;
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+/* Signature */
+.signature {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2a2a2a;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
